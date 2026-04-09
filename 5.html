@@ -1,0 +1,270 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>₹5 Lakhs Interiors</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('5L BG.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+/* IMAGE CONTROL */
+.img-box {
+    display: flex;
+    justify-content: center;
+}
+
+.img-box img {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* SECTION */
+.section-title {
+    font-weight: bold;
+}
+
+/* FEATURES */
+.feature-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.feature-box:hover {
+    transform: translateY(-8px);
+}
+
+/* ANIMATIONS */
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+.slide-up {
+    animation: slideUp 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .hero {
+        height: 50vh;
+        padding: 20px;
+    }
+
+    .section-title {
+        text-align: center;
+    }
+
+    .text-md-start {
+        text-align: center !important;
+    }
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container fade-in">
+        <h1 class="mb-3">₹5 Lakhs Interiors</h1>
+        <p class="lead">More Storage and More Functionality</p>
+    </div>
+</section>
+
+<!-- LIVING ROOM -->
+<section class="my-5">
+<div class="container">
+<h2 class="section-title text-center mb-4">Living Room</h2>
+
+<div class="row align-items-center g-4 slide-up">
+    <div class="col-md-6 img-box">
+        <img src="5L TV Unit.png">
+    </div>
+    <div class="col-md-6 text-md-start text-center">
+        <h4>Floating TV Unit</h4>
+        <p>
+            Simple wall-mounted TV unit with minimal storage.
+            Designed for compact spaces with clean modern aesthetics.
+        </p>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- BEDROOM -->
+<section class="my-5 bg-light py-5">
+<div class="container">
+<h2 class="section-title text-center mb-4">Master Bedroom</h2>
+
+<div class="row align-items-center g-4 slide-up">
+    <div class="col-md-6 order-md-2 img-box">
+        <img src="5 L Bedroom.png">
+    </div>
+    <div class="col-md-6 text-md-start text-center">
+        <h4>Wardrobe + Dressing Unit</h4>
+        <p>
+            Full-height wardrobe with increased storage capacity, along with a separate dressing unit for added convenience and functionality.
+        </p>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- CHILDREN BEDROOM -->
+<section class="my-5">
+    <div class="container">
+    <h2 class="section-title text-center mb-4">Children's Bedroom</h2>
+    
+    <div class="row align-items-center g-4 slide-up">
+        <div class="col-md-6 img-box">
+            <img src="Bedroom 3.5.png">
+        </div>
+        <div class="col-md-6 text-md-start text-center">
+            <h4>Wardrobe for Kids Room</h4>
+            <p>
+                Functional wardrobe designed specifically for children's bedroom,
+                offering organized storage for clothes, toys, and essentials.
+                Simple, space-efficient design without dressing unit.
+            </p>
+        </div>
+    </div>
+    
+    </div>
+    </section>
+
+<!-- KITCHEN -->
+<section class="my-5 bg-light py-5">
+    <div class="container">
+    <h2 class="section-title text-center mb-4">Modular Kitchen</h2>
+    
+    <div class="row align-items-center g-4 slide-up">
+        <div class="col-md-6 order-md-2 img-box">
+            <img src="5 Kitchen.png">
+        </div>
+        <div class="col-md-6 text-md-start text-center">
+        <h4>Upgraded Modular Kitchen</h4>
+        <p>
+            “L-shaped modular kitchen with loft storage, better storage planning, improved usability, and clean modern finishes.”
+        </p>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="my-5">
+<div class="container text-center">
+<h2 class="section-title mb-5">What You Get</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3 col-6">
+<div class="feature-box">
+<i class="bi bi-tv fs-1 mb-3"></i>
+<p>TV Unit</p>
+</div>
+</div>
+
+<div class="col-md-3 col-6">
+<div class="feature-box">
+<i class="bi bi-door-open fs-1 mb-3"></i>
+<p>Wardrobes</p>
+</div>
+</div>
+
+<div class="col-md-3 col-6">
+<div class="feature-box">
+<i class="bi bi-person-square fs-1 mb-3"></i>
+<p>Dressing Unit</p>
+</div>
+</div>
+
+<div class="col-md-3 col-6">
+<div class="feature-box">
+<i class="bi bi-grid fs-1 mb-3"></i>
+<p>Modular Kitchen</p>
+</div>
+</div>
+
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="text-center py-5 bg-dark text-white">
+<h2 class="mb-3">Upgrade Your Living Experience</h2>
+<p>More storage, better usability, and a modern premium feel</p>
+<a href="index.html" class="btn btn-warning mt-3">Back to Home</a>
+</section>
+
+<footer id="contact">
+    <div class="container text-center">
+
+        <p><i class="bi bi-telephone"></i> +91 8790312441</p>
+        <p><i class="bi bi-envelope"></i> thotaa.official@gmail.com</p>
+        <p><i class="bi bi-geo-alt"></i> Address
+            10-3-444/94, P S Nagar,
+            Near St. Ann's Girls High School,
+            Hyderabad, Telangana – 500057</p>
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/projects_by_bhavesh?utm_source=qr&igsh=ZmNvM29ydW9wNzU3" target="_blank">
+                <i class="bi bi-instagram"></i>
+            </a>
+        </div>
+
+        <p class="mt-3">© 2026 Thotaa Constructions</p>
+    </div>
+</footer>
+
+</body>
+</html>
